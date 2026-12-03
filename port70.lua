@@ -31,6 +31,7 @@ local setugid = require "port70.setugid"
 
 math.randomseed(require("org.conman.math").seed())
 require("org.conman.fsys.magic"):flags('mime')
+os.setlocale("")
 
 -- ************************************************************************
 
